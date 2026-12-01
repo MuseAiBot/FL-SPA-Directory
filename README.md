@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # FED-SPA Florida Establishment Directory
 
 <img width="896" height="504" alt="fed-spa-large" src="https://github.com/user-attachments/assets/761bc599-5d31-4bb2-b64b-f29198e29eab" />
