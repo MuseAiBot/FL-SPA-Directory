@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FL-SPA-Directory&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FL-SPA-Directory banner" />
 # FL-SPA-Directory
 > FED-SPA Florida Establishment Directory - a no-backend directory of licensed Florida massage establishments, verified against the Florida DOH MQA portal.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -24,6 +23,14 @@ A no-backend, once-a-year directory of licensed massage establishments in the St
 
 > **Data as of 2026-09-07 · 1 licensed record · Release `2026.1`**
 > The data is a snapshot, not a live feed. **Always re-verify on the [MQA portal](https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders) before making any decision.** See [docs/legal_disclaimer.md](docs/legal_disclaimer.md).
+
+## Diagrams
+
+![Three constraints — they are the architecture](images/three-constraints.png)
+
+![Six surfaces, one dataset](images/six-surfaces.png)
+
+![Two tiers of data, one annual refresh](images/two-tiers-annual-refresh.png)
 
 ## The one-line pitch
 
