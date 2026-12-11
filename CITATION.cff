@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use FL-SPA-Directory, please cite it as below."
+type: software
+title: FL-SPA-Directory
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED-SPA Florida Establishment Directory - a no-backend directory of licensed Florida massage establishments, verified against the Florida DOH MQA portal."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/FL-SPA-Directory"
+url: "https://museaibot.github.io/FL-SPA-Directory/"
+license: MIT
+keywords:
+  - directory
+  - florida
+  - spa
+  - fed-spa
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents

@@ -1,5 +1,7 @@
 <div align="center">
 # FL-SPA-Directory
+
+![FL-SPA-Directory](assets/hero.svg)
 > FED-SPA Florida Establishment Directory - a no-backend directory of licensed Florida massage establishments, verified against the Florida DOH MQA portal.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
